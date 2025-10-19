@@ -15,4 +15,7 @@ public interface UserService {
     void setRemainingUsageTimeGPU(SetRemainingUsageTimeGPURequest request);
     List<UserAllResponse> getAllUsers();
     UserRole getUserRole(UserEntity userEntity);
+    void deleteUserByUsername(String username);
+    Integer getCountUsersInCurrentGroup(Integer groupId);
+
 }
